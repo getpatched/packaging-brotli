@@ -2,6 +2,10 @@
 
 GetPatched maintains selected security backports for distribution packages whose normal security support has ended. This repository contains a target-specific build recipe, patch and regression probe; it does not fork or vendor a second complete copy of Brotli. Builds fetch the exact public Ubuntu source package and keep Ubuntu's packaging and existing patches.
 
+Package CI tests the target distribution and architecture in Linux containers. The containers share the runner kernel. This recipe has no kernel-specific test matrix. [GetPatched support scope](https://github.com/getpatched/platform/blob/main/docs/project-policies.md#support-scope)
+
+[Package manifest](package-manifest.json) · [Patch metadata](patches/metadata.json)
+
 ## Current target
 
 | Field | Value |
