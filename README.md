@@ -23,6 +23,8 @@ The small hex fixture is a malformed block-switch stream from a public CVE repro
 
 ## Sponsorship and licenses
 
+[Package CI](https://github.com/getpatched/packaging-brotli/actions/workflows/package-ci.yml) builds every configured target in the exact commit pushed to `getpatched/focal`. The workflow verifies installation through a temporary signed APT repository, runs the configured installed checks, and retains build inputs and paired scan evidence. Release verification and publication use the separate Platform workflow.
+
 All recipe source and patches are public from day one. For the official binary only, every active individual GitHub Sponsors tier gets access during the first seven days. Early binaries may be used privately and commercially; redistribution is prohibited until public promotion. Access ends when GitHub reports sponsorship inactive. GetPatched-authored material is MIT-licensed; the Brotli and Ubuntu source notices remain in force. See `LICENSES/GETPATCHED-EARLY-ACCESS-1.2.md` and `LICENSES/ubuntu-source-copyright`.
 
 Target support is specific to Ubuntu release and architecture. Adding another release or arm64 requires its own exact source pin, patch applicability check, build, installed regression, scan and APT test.

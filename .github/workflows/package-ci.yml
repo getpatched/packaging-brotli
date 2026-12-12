@@ -1,6 +1,8 @@
 name: Package CI
 
 on:
+  push:
+    branches: [getpatched/focal]
   pull_request:
   merge_group:
   workflow_dispatch:
