@@ -1,6 +1,8 @@
 name: Package CI
 
 on:
+  push:
+    branches: [getpatched/focal]
   pull_request:
   merge_group:
   workflow_dispatch:
@@ -17,7 +19,7 @@ permissions:
 
 jobs:
   package:
-    if: github.event_name != 'schedule' && !inputs.drift
+    if: github.event_name != 'schedule' && !inputs.drift && !(github.event_name == 'push' && github.event.deleted)
     uses: getpatched/actions/.github/workflows/package-ci.yml@cea654575aec4f7e74125447b64cc7997f320793
     with:
       tooling_ref: cea654575aec4f7e74125447b64cc7997f320793
